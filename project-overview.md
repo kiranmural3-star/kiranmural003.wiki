@@ -1,22 +1,29 @@
-### # To-Do List Application
+# Drift Detection Project
 
-### This project is a simple task management application.
+## Introduction
+This project is used to detect drift issues in gaming controllers.
 
-### ## Features
-### - Add tasks
-### - Edit tasks
-### - Delete tasks
-### - Mark tasks as completed
+## Features
+- Detects movement
+- Measures drift accuracy
+- User-friendly interface
+- Real-time response
 
-### ## Technologies Used
-### - HTML
-### - CSS
-### - JavaScript
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
 
-### ## Installation
-### 1. Download the project
-### 2. Open the folder
-### 3. Run index.html in browser
+## Project Link
+[Open Project](https://joystick-drift-detection.onhercules.app/)
 
-### ## Author
-### John Doe[GitHub](https://github.com)
+## How to Use
+1. Open the project link
+2. Move the joystick
+3. Observe the drift detection result
+
+## Purpose
+The purpose of this project is to help users identify controller joystick drift problems easily.
+
+## Conclusion
+This project provides a simple and effective way to test joystick drift online.
